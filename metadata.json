@@ -1,0 +1,5 @@
+{
+  "name": "PythonMentor",
+  "description": "Interaktywny notatnik do nauki Pythona z wbudowanym nauczycielem AI, który tłumaczy kod linijka po linijce, symuluje wynik i wyjaśnia pojęcia jak inteligentny słownik.",
+  "requestFramePermissions": []
+}
